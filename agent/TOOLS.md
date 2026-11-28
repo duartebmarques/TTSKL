@@ -1,0 +1,3 @@
+# TOOLS — every command or script agents run. One line each: `- <name> — <what it does> — <command in backticks> — <what it needs> — verified YYYY-MM-DD` (or `unverified: <reason>` instead)
+- self-test — none automated: the product is one Windows PowerShell file and this machine has no PowerShell — `true` — nothing — unverified: no Windows here
+- checks — manual, on Windows 10/11: right-click TTSKL.ps1 -> Run with PowerShell; press A, Shift, Enter, click the mouse; each must show PRESSED then released in the window and in Desktop\TTSKL-keys.log; close the window and confirm no powershell process remains — manual — a Windows machine — unverified: no Windows here
